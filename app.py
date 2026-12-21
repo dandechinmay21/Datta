@@ -13,8 +13,8 @@ from shared.config import DEPARTMENTS
 # Page config
 # -------------------------------------------------
 st.set_page_config(
-    page_title="Temple & Department Inventory",
-    page_icon="🛕",
+    page_title="Nawas & Department Inventory",
+    page_icon="🏛️",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -50,7 +50,7 @@ selected_dept = dept_options[selected_label]
 st.sidebar.markdown("---")
 st.sidebar.caption(
     "Each department has its own worksheets "
-    "(e.g. Temple_Rooms, Temple_Items…). "
+    "(e.g. Nawas_Rooms, Nawas_Items…). "
     "New departments can be added without affecting existing ones."
 )
 
@@ -58,7 +58,7 @@ st.sidebar.caption(
 # Guard – need spreadsheet ID
 # -------------------------------------------------
 if not st.session_state.spreadsheet_id:
-    st.title("🛕 Multi-Department Inventory System")
+    st.title("🏛️ Multi-Department Inventory System")
     st.warning("Please enter a **Google Spreadsheet ID** in the sidebar to continue.")
     st.markdown(
         """
