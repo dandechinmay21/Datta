@@ -1,6 +1,6 @@
 """
 Generic Google Sheets backend.
-Reusable by any department (Temple, Kitchen, Admin, Maintenance, etc.)
+Reusable by any department (Nawas, Kitchen, Admin, Maintenance, etc.)
 """
 
 import streamlit as st
